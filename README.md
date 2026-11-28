@@ -1,7 +1,8 @@
-
 <div align="center">
 
-<img src="profilejpg.jpg" width="180" style="border-radius: 50%;" />
+<img src="Profile.jpg" width="180" />
+
+</div>
 
 # CAESAR RIAN G. MURIO
 
